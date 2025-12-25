@@ -1,0 +1,683 @@
+{
+  "domain": "www.freshworks.com",
+  "url": "https://www.freshworks.com",
+  "timestamp": 1766583955.5365498,
+  "pages": {
+    "homepage": {
+      "url": "https://www.freshworks.com",
+      "title": "Freshworks: Uncomplicated Software | IT Service, Customer Service",
+      "meta_description": "Freshworks enterprise-grade solutions are powerful, yet easy to use, and quick to deliver results for customer service and IT teams",
+      "headings": {
+        "h1": [
+          "Uncomplicate your IT and customer service"
+        ],
+        "h2": [
+          "Powerful solutions to unlock loyalty, efficiency, and growth",
+          "Freddy: Agentic AI that reasons, acts, and resolves",
+          "Designed for ease, built for value",
+          "Join 73,000+ companies uncomplicating service delivery",
+          "Get the insights you need",
+          "Get started with Freshworks"
+        ],
+        "h3": [
+          "Free to try. Fast to scale.",
+          "See rapid impact in action",
+          "Learn, explore, get inspired"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "freemium",
+        "price_evidence": [
+          "our library of case studies, product tours, webinars and insights. Browse more Cont",
+          "Free tier mentioned"
+        ],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.6
+      },
+      "ctas": [
+        "Demo",
+        "Try it free",
+        "Book a demo",
+        "Contact Us"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "amc-theatres-logo",
+        "University of Pennsylvania-Trustbar-logo",
+        "kc-trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE Aerospace-trustbar-logo",
+        "company-taylor-made logo",
+        "customer-story-carrefour-company logo",
+        "company-texas-am logo",
+        "customer-story-hobbycraft-company logo",
+        "customers-story-frasers-company logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University of Pennsylvania-Trustbar-logo",
+          "kc-trustbar-logo",
+          "American Express Trustbar Logo",
+          "7Eleven-trustbar-logo",
+          "GE Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "se": {
+      "url": "https://www.freshworks.com/se",
+      "title": "Freshworks: okomplicerad programvara | IT-support, kundtj\u00e4nst",
+      "meta_description": "Freshworks l\u00f6sningar i f\u00f6retagsklass \u00e4r kraftfulla, enkla att anv\u00e4nda och levererar snabba resultat f\u00f6r kundtj\u00e4nst- och IT-team",
+      "headings": {
+        "h1": [
+          "F\u00f6renkla IT och kundtj\u00e4nst"
+        ],
+        "h2": [
+          "Kraftfulla l\u00f6sningar som fr\u00e4mjar kundlojalitet, effektivitet och tillv\u00e4xt",
+          "Ett l\u00e4ttanv\u00e4nt verktyg som \u00e4r byggt f\u00f6r att skapa merv\u00e4rde",
+          "G\u00f6r som mer \u00e4n 73 000 f\u00f6retag \u2013 f\u00f6renkla din tj\u00e4nsteleverans",
+          "F\u00e5 insikterna du beh\u00f6ver",
+          "Kom ig\u00e5ng med Freshworks"
+        ],
+        "h3": [
+          "Testa utan kostnad. Skala upp snabbt.",
+          "Se hur snabba resultat ser ut i praktiken",
+          "L\u00e4s, f\u00f6rdjupa dig, l\u00e5t dig inspireras"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.3
+      },
+      "ctas": [
+        "Demo",
+        "Boka en demonstration"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "amc-theatres-logo",
+        "University of Pennsylvania-Trustbar-logo",
+        "kc-trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE Aerospace-trustbar-logo",
+        "company-taylor-made logo",
+        "customer-story-carrefour-company logo",
+        "company-texas-am logo",
+        "customer-story-hobbycraft-company logo",
+        "customers-story-frasers-company logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University of Pennsylvania-Trustbar-logo",
+          "kc-trustbar-logo",
+          "American Express Trustbar Logo",
+          "7Eleven-trustbar-logo",
+          "GE Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "demo": {
+      "url": "https://www.freshworks.com/demo",
+      "title": "Freshworks Demo Request",
+      "meta_description": "Request a demo of Freshworks products. Book a consultation with our solution specialists to identify your business challenges and discover our product capabilities to address your needs.",
+      "headings": {
+        "h1": [],
+        "h2": [
+          "Demo Freshworks products",
+          "Ready for a free trial?"
+        ],
+        "h3": []
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "unknown",
+        "price_evidence": [
+          "Free tier mentioned"
+        ],
+        "billing_units": [],
+        "gating_signals": [],
+        "confidence": 0.6
+      },
+      "ctas": [
+        "Try now"
+      ],
+      "social_links": {},
+      "integrations": [
+        "freshworks-logo",
+        "company-chargebee-logo",
+        "company-taylormade-logo",
+        "company-western-sussex-hospitals-logo",
+        "company-ringcentral-logo-2",
+        "company-wake-forest-university-logo",
+        "company-trainline-logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "fr": {
+      "url": "https://www.freshworks.com/fr",
+      "title": "Freshworks : un logiciel simplifi\u00e9 | Service informatique, service client",
+      "meta_description": "Les solutions professionnelles Freshworks sont puissantes et simples d\u2019utilisation. Elles permettent \u00e9galement d\u2019optimiser rapidement les r\u00e9sultats du service client et de l\u2019\u00e9quipe informatique.",
+      "headings": {
+        "h1": [
+          "Simplifiez-vous l\u2019informatique et le service client"
+        ],
+        "h2": [
+          "Des solutions puissantes pour renforcer la fid\u00e9lisation, l\u2019efficacit\u00e9 et la croissance",
+          "Con\u00e7u pour \u00eatre simple et g\u00e9n\u00e9rer de la valeur",
+          "Rejoignez plus de 73 000 entreprises ayant simplifi\u00e9 leur prestation de services",
+          "Obtenez les informations dont vous avez besoin",
+          "D\u00e9marrer avec Freshworks"
+        ],
+        "h3": [
+          "Essai gratuit. \u00c9volution rapide.",
+          "Voir l\u2019impact rapide de notre solution en pleine action",
+          "Apprendre, explorer, s\u2019inspirer"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.3
+      },
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "amc-theatres-logo",
+        "University of Pennsylvania-Trustbar-logo",
+        "kc-trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE Aerospace-trustbar-logo",
+        "entreprise-taylor-made logo",
+        "temoignage-client-entreprise-carrefour logo",
+        "entreprise-texas-am logo",
+        "customer-story-hobbycraft-company logo",
+        "customers-story-frasers-company logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University of Pennsylvania-Trustbar-logo",
+          "kc-trustbar-logo",
+          "Logo American Express Trustbar",
+          "7Eleven-trustbar-logo",
+          "GE Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "freshdesk_pricing": {
+      "url": "https://www.freshworks.com/freshdesk/pricing",
+      "title": "Freshdesk Pricing & Plans | Freshworks",
+      "meta_description": "Freshdesk pricing starts at $15. Get the Free Program for 2 users and explore features across all plans. Compare options and choose the right helpdesk for you.",
+      "headings": {
+        "h1": [
+          "Freshdesk pricing"
+        ],
+        "h2": [
+          "Start free. Scale as you grow",
+          "Frequently Asked Questions"
+        ],
+        "h3": [
+          "How does the 14-day free trial work?",
+          "Can I upgrade or downgrade my subscription?",
+          "Do you have any cancellation fees?",
+          "What types of payment do you accept?",
+          "What is a session in Freddy AI Agent?",
+          "How can I buy additional Freddy AI Agent sessions?",
+          "Do I need to purchase Freddy AI Copilot for all agents?",
+          "Do I get free Freddy AI Agent sessions on any plan?",
+          "Are day passes available for Freddy AI Copilot?",
+          "What are connector app tasks?"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [
+          {
+            "plan": "Free",
+            "price": "\u20b9999 /",
+            "features": [],
+            "description": "Growth Ticketing, customer portal, reports and more. Ideal for small businesses that want to offer intuitive, industry-leading support \u20b9999 /agent/month, billed annually Try it free Pro Most Popular Everything in Growth plus customized support portals, custom objects, advanced ticketing, custom repo"
+          }
+        ],
+        "pricing_model": "freemium",
+        "price_evidence": [
+          "fer intuitive, industry-leading support \u20b9999 /agent/month, billed annually Try it fr",
+          "rting, and different routing mechanisms \u20b93,599 /agent/month, billed annually Try it fr",
+          "additional security features, and more \u20b95,699 /agent/month, billed annually Try it fr",
+          "ortal Multilingual Help Desk Collaborators 5,000 collaborators included 5,000 collaborat",
+          "I Agent* * First 500 sessions included. \u20b94,299 per 100 sessions Freddy AI Copilot Fred",
+          "features Start free. Scale as you grow \u20b90 for 1-2 agents for 6 months Perfect for",
+          "Free tier mentioned"
+        ],
+        "billing_units": [
+          "/agent",
+          "/month"
+        ],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.9
+      },
+      "ctas": [
+        "Demo",
+        "Try it free",
+        "Sign up",
+        "Contact Us"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "company-bridgestone-logo",
+        "company-sonatasoftware-logo",
+        "company-orderin-logo",
+        "company-bigbus-logo"
+      ],
+      "trust_signals": {
+        "testimonials": [
+          "Using Freshdesk has been an unmitigated success\u2014it\u2019s deployed on multiple teams and departments, and there\u2019s been no pushback. Bryce Young User Operations Engineer, Hired Read more"
+        ],
+        "certifications": [
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "events_refresh_virtual_summit_2025": {
+      "url": "https://www.freshworks.com/events/refresh-virtual-summit-2025",
+      "title": "Refresh Virtual Summit 2025 | Future of Customer & Employee Experience",
+      "meta_description": "Refresh Virtual Summit 2025 by Freshworks - a global event for leaders in CX, IT, HR, and sales. Discover trends, tools, and strategies shaping the future of customer and employee engagement.",
+      "headings": {
+        "h1": [
+          "Activate. Accelerate. Uncomplicate."
+        ],
+        "h2": [
+          "Learn today, implement tomorrow",
+          "Make connections, bust complexity, and accelerate with Freshworks AI."
+        ],
+        "h3": [
+          "Refresh",
+          "Refresh Summit is the premier event for CX, IT, and business leaders ready to cut through the noise and accelerate results.",
+          "Dennis Woodside",
+          "Mika Yamamoto",
+          "Daniel Keyworth",
+          "General",
+          "Refresh"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "freemium",
+        "price_evidence": [
+          "on for Intelligent IT Operations For years, people have said the CMDB is dead, too",
+          "Free tier mentioned"
+        ],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.6
+      },
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "Powered by Onetrust"
+        ],
+        "stats": [
+          "100% virtual & free:"
+        ]
+      }
+    },
+    "es": {
+      "url": "https://www.freshworks.com/es",
+      "title": "Freshworks: software sencillo | Servicio de TI, servicio al cliente",
+      "meta_description": "Las soluciones de Freshworks de nivel empresarial son potentes pero f\u00e1ciles de utilizar, y ofrecen resultados a los equipos de servicio al cliente y TI",
+      "headings": {
+        "h1": [
+          "Al\u00e9jese de las complicaciones en su prestaci\u00f3n de servicios de TI y asistencia al cliente"
+        ],
+        "h2": [
+          "Soluciones potentes para lograr lealtad, eficiencia y crecimiento sin l\u00edmites",
+          "Dise\u00f1ado para la simplicidad, desarrollado por su valor",
+          "\u00danase a m\u00e1s de 73 000 empresas que dejaron atr\u00e1s las complicaciones en la prestaci\u00f3n de servicios",
+          "Obtenga la informaci\u00f3n que necesita",
+          "Empiece con Freshworks"
+        ],
+        "h3": [
+          "Pru\u00e9belo gratis. Escala sin complicaciones.",
+          "Compruebe el impacto inmediato en acci\u00f3n",
+          "Aprenda, explore, insp\u00edrese"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.3
+      },
+      "ctas": [
+        "Demostraci\u00f3n",
+        "Reserve una demostraci\u00f3n"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "amc-theatres-logo",
+        "University of Pennsylvania-Trustbar-logo",
+        "kc-trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE Aerospace-trustbar-logo",
+        "company-taylor-made logo",
+        "customer-story-carrefour-company logo",
+        "company-texas-am logo",
+        "customer-story-hobbycraft-company logo",
+        "customers-story-frasers-company logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University of Pennsylvania-Trustbar-logo",
+          "kc-trustbar-logo",
+          "American Express Trustbar Logo",
+          "7Eleven-trustbar-logo",
+          "GE Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "products": {
+      "url": "https://www.freshworks.com/products",
+      "title": "Freshworks Products: IT, Customer Service & CRM Solutions",
+      "meta_description": "Learn about every Freshworks product. Freshworks offers modern business software for automating IT, customer service, and support. Learn more right here.",
+      "headings": {
+        "h1": [
+          "Products & Free Trials"
+        ],
+        "h2": [
+          "Customer Service Products",
+          "IT and Employee Service Products",
+          "Customer Relationship Management Products",
+          "Product Features & Capabilities A-Z"
+        ],
+        "h3": [
+          "Freshdesk",
+          "Freshdesk Omni",
+          "Freshchat",
+          "Freshcaller",
+          "Freshservice for IT teams",
+          "Freshservice for Business Teams",
+          "Freshservice for MSPs",
+          "Freshsales",
+          "Freshsales Suite",
+          "Freshmarketer"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [
+          "Free tier mentioned"
+        ],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.6
+      },
+      "ctas": [
+        "Demo",
+        "Try it free",
+        "Get a demo"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "nl": {
+      "url": "https://www.freshworks.com/nl",
+      "title": "Freshworks: Eenvoudige software | IT-service, klantenservice",
+      "meta_description": "De oplossingen op enterpriseniveau van Freshworks zijn krachtig, gebruiksvriendelijk en leveren snel resultaat voor klantenservice- en IT-teams.",
+      "headings": {
+        "h1": [
+          "Vereenvoudig uw IT en klantenservice"
+        ],
+        "h2": [
+          "Krachtige oplossingen voor loyaliteit, effici\u00ebntie en groei",
+          "Ontworpen voor gemak, gemaakt voor waarde",
+          "Sluit u aan bij meer dan 73.000 bedrijven die hun dienstverlening vereenvoudigen",
+          "Ontvang de inzichten die u nodig hebt",
+          "Begin met Freshworks"
+        ],
+        "h3": [
+          "Probeer het gratis uit. Schaal snel op.",
+          "Bekijk de snelle impact in actie",
+          "Leer, ontdek en doe inspiratie op"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.3
+      },
+      "ctas": [
+        "Demo",
+        "Boek een demo"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "Bridgestone-logo",
+        "Tata Digital-logo",
+        "S&P Global-logo",
+        "amc-theatres-logo",
+        "University of Pennsylvania-Trustbar-logo",
+        "kc-trustbar-logo",
+        "American Express Trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE Aerospace-trustbar-logo",
+        "bedrijf-taylor-made logo",
+        "klantverhaal-carrefour-bedrijf logo",
+        "bedrijf-texas-am logo",
+        "klantverhaal-hobbycraft-bedrijf logo",
+        "klantverhaal-frasers-bedrijf logo",
+        "Freshworks-logo donker"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University of Pennsylvania-Trustbar-logo",
+          "kc-trustbar-logo",
+          "American Express Trustbar-logo",
+          "7Eleven-trustbar-logo",
+          "GE Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    },
+    "de": {
+      "url": "https://www.freshworks.com/de",
+      "title": "Freshworks: unkomplizierte Software | IT-Service, Kundenservice",
+      "meta_description": "Die Unternehmensl\u00f6sungen von Freshworks sind leistungsstark, einfach zu bedienen und liefern Kundenservice- und IT-Teams schnelle Ergebnisse.",
+      "headings": {
+        "h1": [
+          "Vereinfachen Sie Ihre IT und Ihren Kundenservice"
+        ],
+        "h2": [
+          "Leistungsstarke L\u00f6sungen f\u00fcr h\u00f6here Kundenbindung, Effizienz und Wachstumsraten",
+          "Konzipiert f\u00fcr Einfachheit, entwickelt f\u00fcr Mehrwert",
+          "Schlie\u00dfen Sie sich den \u00fcber 73.000 Unternehmen an, die ihre Servicebereitstellung vereinfachen",
+          "Erhalten Sie die Informationen, die Sie ben\u00f6tigen",
+          "Starten Sie mit Freshworks"
+        ],
+        "h3": [
+          "Kostenlos testen. Schnell skalieren.",
+          "Schnelle Wirkung in Aktion sehen",
+          "Erleben, entdecken, inspirieren lassen"
+        ]
+      },
+      "features": [],
+      "pricing": {
+        "plans": [],
+        "pricing_model": "sales-led",
+        "price_evidence": [],
+        "billing_units": [],
+        "gating_signals": [
+          "Sales-gated pricing"
+        ],
+        "confidence": 0.3
+      },
+      "ctas": [
+        "Demo",
+        "Demo anfordern"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/FreshworksInc",
+        "linkedin": "https://linkedin.com/company/freshworks-inc",
+        "facebook": "https://www.facebook.com/FreshworksInc",
+        "youtube": "https://www.youtube.com/c/FreshworksInc"
+      },
+      "integrations": [
+        "freshworks-logo",
+        "amc-theatres-logo",
+        "kc-trustbar-logo",
+        "7Eleven-trustbar-logo",
+        "GE-Aerospace-trustbar-logo",
+        "company-taylor-made logo",
+        "customer-story-carrefour-company logo",
+        "company-texas-am logo",
+        "customer-story-hobbycraft-company logo",
+        "customers-story-frasers-company logo"
+      ],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [
+          "University-of-Pennsylvania-Trustbar-Logo",
+          "kc-trustbar-logo",
+          "American-Express-Trustbar-Logo",
+          "7Eleven-trustbar-logo",
+          "GE-Aerospace-trustbar-logo",
+          "Powered by Onetrust"
+        ],
+        "stats": []
+      }
+    }
+  },
+  "summary": {
+    "company_name": "Freshworks: Uncomplicated Software",
+    "description": "Freshworks enterprise-grade solutions are powerful, yet easy to use, and quick to deliver results for customer service and IT teams",
+    "domain": "www.freshworks.com",
+    "website_url": "https://www.freshworks.com",
+    "pricing_tiers": 0,
+    "features_count": 0,
+    "total_pages_scraped": 0,
+    "ctas": [],
+    "socials": {},
+    "integrations": [],
+    "trust_signals": {
+      "testimonials": [],
+      "certifications": [],
+      "companies": [],
+      "stats": []
+    }
+  }
+}

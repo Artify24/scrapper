@@ -1,0 +1,501 @@
+{
+  "domain": "www.zoho.com",
+  "url": "https://www.zoho.com/en-in/crm/",
+  "timestamp": 1766581882.9883895,
+  "pages": {
+    "homepage": {
+      "url": "https://www.zoho.com",
+      "title": "Zoho | Cloud Software Suite for Businesses",
+      "meta_description": "A unique and powerful software suite for businesses of all sizes. With 55+ applications, Zoho is trusted by 130 million+ users for their end-to-end business needs.",
+      "headings": {
+        "h1": [
+          "Your life's work, powered by our life's work"
+        ],
+        "h2": [
+          "To build anything that truly lasts, it takes time",
+          "Zoho One",
+          "BRANDS THAT TRUST US",
+          "Multiply the impact of your workforce with Zia, Zoho\u2019s powerful AI assistant",
+          "Made in India. Made for the World.",
+          "Your privacy is our responsibility",
+          "The core values and principles that drive us",
+          "Ready to do your best work? Let's get you started."
+        ],
+        "h3": [
+          "Long-term commitment",
+          "Focus on research and development",
+          "Customer-first philosophy"
+        ]
+      },
+      "features": [],
+      "pricing": [],
+      "ctas": [
+        "Sign Up"
+      ],
+      "social_links": {
+        "twitter": "https://twitter.com/zoho",
+        "linkedin": "https://www.linkedin.com/company/zohocorp/",
+        "facebook": "https://www.facebook.com/zoho/",
+        "instagram": "https://www.instagram.com/zoho/",
+        "youtube": "https://www.youtube.com/zoho"
+      },
+      "integrations": [
+        "Partners"
+      ],
+      "trust_signals": {
+        "testimonials": [
+          "\"You can be a startup, mid-sized company, or an enterprise\u2014Zoho One is a boon for all.\"",
+          "Prakarsh Gagdani CEO, 5paisa.com (an IIFL subsidiary)",
+          "\"With our complete business under control, our productivity is up by 80% in the last year that we have been using Zoho.\" Thomas John Managing Director, Agappe Diagnostics"
+        ],
+        "certifications": [
+          "Zoho for Enterprise"
+        ],
+        "companies": [],
+        "stats": []
+      }
+    },
+    "mail": {
+      "url": "https://www.zoho.com/mail/?src=zGlobalRelatedProducts",
+      "title": "Secure & Professional Business Email for your Organization | Zoho Mail",
+      "meta_description": "Ad-free Business Email Hosting with a clean, easy-to-use interface. Secure & professional with integrated business Calendar, Contacts, Notes & Tasks.",
+      "headings": {
+        "h1": [
+          "Secure business email for your organization"
+        ],
+        "h2": [
+          "Get started with ad-free email.",
+          "Unparalleled security and privacy",
+          "Stay professional with email@yourdomain.com",
+          "Extensive Admin Console",
+          "Email retention and e-Discovery",
+          "Mail on Mobile",
+          "Streams - the newer way to email",
+          "Business email FAQ",
+          "Private. Secure. No ads."
+        ],
+        "h3": [
+          "Data Privacy and Security",
+          "Email and Calendar Migration",
+          "Business email with CRM"
+        ]
+      },
+      "features": [
+        "Pause",
+        "Dark mode",
+        "Features",
+        "Enterprise"
+      ],
+      "pricing": [
+        {
+          "plan": "Plan",
+          "price": "Contact Sales",
+          "features": [],
+          "description": "Business Email Personal Email"
+        }
+      ],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/ZohoMail/",
+        "facebook": "https://www.facebook.com/zoho/",
+        "youtube": "https://www.youtube.com/ZohoMailofficial"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [
+          "A little over a year ago, the entire NIC\u2019s (National Informatics Centre) email system, which was previously run on other applications, shifted to a Zoho email basis after a process of price discovery and tendering. It is functioning effectively, and we\u2019ve been quite happy with the way it\u2019s been working. S Krishnan Secretary of the Ministry of Electronics and IT, Government of India"
+        ],
+        "certifications": [],
+        "companies": [],
+        "stats": []
+      }
+    },
+    "desk": {
+      "url": "https://www.zoho.com/desk/?src=zGlobalRelatedProducts",
+      "title": "Zoho Desk | Top Rated Customer Service Help Desk Software",
+      "meta_description": "Zoho Desk is an online customer service help desk software for happier customers, empowered agents, and healthier businesses. Get a 15-day free trial.",
+      "headings": {
+        "h1": [
+          "Built for how India delivers service"
+        ],
+        "h2": [
+          "Get 15-day free trial",
+          "Trusted by 100,000+ businesses",
+          "Zia Agents, at your service",
+          "Happier customers",
+          "Empowered Teams",
+          "Healthier businesses",
+          "Fully Mobile",
+          "Integrates with apps you use daily",
+          "Why choose Zoho Desk?"
+        ],
+        "h3": [
+          "Sensational software for a sensible price"
+        ]
+      },
+      "features": [
+        "OmnichannelSelf service Guided conversationsService level agreements",
+        "Contextual supportIntuitive interfaceArtificial intelligenceAccessibility controls",
+        "Built-in analyticsReal-time insightsWorkflow and automationPredictive intelligence",
+        "Features"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/ZohoDesk",
+        "linkedin": "https://www.linkedin.com/showcase/28766498/",
+        "facebook": "https://www.facebook.com/DeskZoho/",
+        "instagram": "https://www.instagram.com/zoho_desk/",
+        "youtube": "https://www.youtube.com/channel/UC-7KcFeu7HlItHlPggpLn4Q"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [],
+        "companies": [],
+        "stats": [
+          "Strata cut down ticket resolution time by 50% using Zoho Desk.",
+          "50% faster implementation than most customer service software"
+        ]
+      }
+    },
+    "es_xl_crm": {
+      "url": "https://www.zoho.com/es-xl/crm/?zredirect=f&zsrc=langdropdown",
+      "title": "Zoho CRM | Software de CRM de ventas con calificaci\u00f3n superior por parte de clientes",
+      "meta_description": "Zoho CRM es un software de CRM de ventas en l\u00ednea que ayuda a gestionar las operaciones de los clientes en una sola plataforma de CRM. M\u00e1s de 100 millones de usuarios en todo el mundo conf\u00edan en Zoho.",
+      "headings": {
+        "h1": [
+          "ES F\u00c1CIL CRECER"
+        ],
+        "h2": [
+          "Comienza con la prueba gratuita de 15 d\u00edas",
+          "M\u00e1s de 100 millones de superh\u00e9roes crecen junto con nosotros",
+          "Escala tus ventas",
+          "Todo lo que necesita tu empresa, con una cuidada visi\u00f3n integral.\u00b0",
+          "Crecer con Zoho",
+          "\u00a1Pru\u00e9balo!",
+          "Preguntas frecuentes"
+        ],
+        "h3": [
+          "\u00bfPuedo integrar mis aplicaciones favoritas con Zoho CRM?"
+        ]
+      },
+      "features": [
+        "Caracter\u00edsticas"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/zohocrm",
+        "linkedin": "https://linkedin.com/showcase/zohocrm/",
+        "facebook": "https://www.facebook.com/crmzoho",
+        "instagram": "https://www.instagram.com/zoho_crm/",
+        "youtube": "https://youtube.com/c/ZohoCRMofficial"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [],
+        "companies": [],
+        "stats": []
+      }
+    },
+    "campaigns": {
+      "url": "https://www.zoho.com/campaigns/?src=zGlobalRelatedProducts",
+      "title": "Email marketing software | Zoho Campaigns",
+      "meta_description": "A simple, yet effective platform that helps you send the right email campaign to the right audience at the right time. Sign up today and see how.",
+      "headings": {
+        "h1": [
+          "Email marketing software that grows as you go."
+        ],
+        "h2": [
+          "14-day free trial. No credit card required.",
+          "Create an email campaign within minutes",
+          "Integrations",
+          "Configure SMS marketing with our own gateway",
+          "Your data privacy is our priority",
+          "We\u2019re Recognized Globally",
+          "Email marketing on the go",
+          "Frequently asked questions",
+          "Unleash the power of email marketing with Zoho Campaigns."
+        ],
+        "h3": [
+          "Templates",
+          "Contacts",
+          "Automation",
+          "Optimization",
+          "Our customer success team utilizes Zoho Campaigns for customer outreach, while the IT team leverages it to communicate with their customer base.",
+          "Just getting started? Grow your business with Zoho Campaigns!"
+        ]
+      },
+      "features": [
+        "Features"
+      ],
+      "pricing": [
+        {
+          "plan": "Pro",
+          "price": "Contact Sales",
+          "features": [
+            "What's the difference between Zoho Campaigns and Zoho Marketing Automation?",
+            "Can I send transactional emails through Zoho Campaigns?",
+            "How does Zoho Campaigns help in my email marketing efforts?",
+            "Are emails sent through Zoho Campaigns responsive?",
+            "Can I tie my email marketing and sales together using Zoho Campaigns?",
+            "Do you offer dedicated IPs?"
+          ],
+          "description": "What's the difference between Zoho Campaigns and Zoho Mail? Zoho Campaigns, an email service provider (ESP), is built to help businesses send marketing emails in bulk on a lawful basis. Zoho Mail, an inbox service provider (ISP), is designed for teams and organizations to run and manage their profes"
+        }
+      ],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/ZohoCampaigns",
+        "linkedin": "https://www.linkedin.com/company/zoho-campaigns",
+        "instagram": "https://www.instagram.com/zoho_campaigns/",
+        "youtube": "https://help.zoho.com/portal/en/kb/campaigns/user-guide/settings/merge-tags/articles/video-merge-tags"
+      },
+      "integrations": [
+        "Integrations Zoho Campaigns seamlessly integrates with your tech stack and lets your data work harder for you thanks to a variety of in-house and external application integrations. MORE INTEGRATIONS Youtube Salesforce SurveyMonkey Hubspot Zoho CRM Zapier Zoho Books Shopify Zoho Meeting ZenDesk Zoho Survey Litmus",
+        "Youtube Salesforce SurveyMonkey Hubspot Zoho CRM Zapier Zoho Books Shopify Zoho Meeting ZenDesk Zoho Survey Litmus"
+      ],
+      "trust_signals": {
+        "testimonials": [
+          "Previous We really like Zoho Campaigns for its features and the value for the money we are paying. In terms of open rates, I think we're sitting at around 50%, which is really phenomenal. Tal Moore Sharp Educational Specialist, SMD Technologies Next"
+        ],
+        "certifications": [],
+        "companies": [],
+        "stats": [
+          "million users across"
+        ]
+      }
+    },
+    "crm": {
+      "url": "https://www.zoho.com/crm/?zredirect=f&zsrc=langdropdown&lb=",
+      "title": "Zoho CRM | Top-rated Sales CRM Software by Customers",
+      "meta_description": "Zoho CRM is an online Sales CRM software to help manage your customer operations in one CRM platform. Trusted by over 100+ million users worldwide!",
+      "headings": {
+        "h1": [
+          "IT\u2019S EASY TO GROW"
+        ],
+        "h2": [
+          "Get started with your 15-day free trial",
+          "Trusted by 300K+ businesses worldwide",
+          "Teams that work together, win together",
+          "Staying relevant and driving innovation, since 2005",
+          "Supercharge your sales with Zia Agents",
+          "AI is here to assist.",
+          "Everything your business needs, with a neat 360\u00b0 view.",
+          "Grow with Zoho",
+          "Take us for a spin!",
+          "Frequently Asked Questions"
+        ],
+        "h3": [
+          "Can I integrate my favorite apps with Zoho CRM?"
+        ]
+      },
+      "features": [
+        "GET STARTED Request Demo Why Zoho CRM? Integrations Compare CRMs Edition Selector Quiz Compare Plans Awards & Titles Get Price Quote Contact Sales",
+        "Features"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/zohocrm",
+        "linkedin": "https://linkedin.com/showcase/zohocrm/",
+        "facebook": "https://www.facebook.com/crmzoho",
+        "instagram": "https://www.instagram.com/zoho_crm/",
+        "youtube": "https://youtube.com/c/ZohoCRMofficial"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [],
+        "companies": [],
+        "stats": []
+      }
+    },
+    "en_in_pos": {
+      "url": "https://www.zoho.com/en-in/pos/?src=zGlobalRelatedProducts",
+      "title": "Point of Sale Software | Zoho POS | The Modern Retail POS",
+      "meta_description": "Running a retail business is easier with Zoho POS. The modern retail point of sale software to manage all store operations. Sign up for free.",
+      "headings": {
+        "h1": [
+          "Beyond sales. Beyond walls. In one hour or less."
+        ],
+        "h2": [
+          "You've done everything to build your business. We help you take the next big step.",
+          "Discover what Zoho POS can do for your store",
+          "The Zoho POS experience"
+        ],
+        "h3": [
+          "Sell better",
+          "Manage your entire business",
+          "Join the digital revolution",
+          "Never run out of stock again",
+          "Set up your own mobile store in minutes",
+          "Manage vendors the easy way",
+          "Complete sales management",
+          "Start your ecommerce journey effortlessly",
+          "Know what's going on with your store",
+          "Empower your business with a modern retail POS",
+          "Supermarket",
+          "Apparel",
+          "Boutique"
+        ]
+      },
+      "features": [
+        "Features"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {
+        "linkedin": "http://www.linkedin.com/company/zohopos/",
+        "facebook": "https://www.facebook.com/zohopos",
+        "instagram": "https://www.instagram.com/zohopos",
+        "youtube": "https://www.youtube.com/@ZohoPOS"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [],
+        "companies": [],
+        "stats": []
+      }
+    },
+    "crm_crmplus": {
+      "url": "https://www.zoho.com/crm/crmplus/?src=zGlobalRelatedProducts",
+      "title": "Unified Customer Experience Platform | Zoho CRM Plus",
+      "meta_description": "Zoho CRM Plus is a unified CX platform that empowers your sales, marketing, and customer service teams to work as one, on a single interface. Get started for free.",
+      "headings": {
+        "h1": [
+          "Deliver unforgettable customer experiences",
+          "Basics of CX and Zoho CRM Plus"
+        ],
+        "h2": [
+          "Get Started with your free trial",
+          "Over 100 million users trust Zoho globally.",
+          "What is customer experience management?"
+        ],
+        "h3": [
+          "Give your customers the convenience of omnichannel engagement",
+          "Work in harmony and win customers",
+          "Your customer experience command center",
+          "Increase team productivity with powerful AI",
+          "Boost efficiency and save time with automation",
+          "Leverage unified analytics and grow",
+          "Take help closer to your customers",
+          "Top-rated by customers and review sites",
+          "Perfect for your sales, marketing, service, and other customer-facing teams",
+          "Get ready to deliver superior customer experiences."
+        ]
+      },
+      "features": [
+        "Features"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {},
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [
+          "Salesforce is a nightmare to setup. Zoho is 100x easier to setup and use. Mark Kosier Founder, Cyber Merced",
+          "We upgraded at the beginning of quarantine to CRM Plus. Comes w/ the crm, #socialmedia mgmt, campaigns, surveys, project assignments, work flow charts, surveys, etc. Each part integrates with the others so I get the bigger picture of who's engaging w/ what. Tom & Angela Balsamo Coffee News"
+        ],
+        "certifications": [],
+        "companies": [],
+        "stats": [
+          "Over 100 million users trust Zoho globally."
+        ]
+      }
+    },
+    "en_in_crm": {
+      "url": "https://www.zoho.com/en-in/crm",
+      "title": "Zoho CRM | Top-rated Sales CRM Software by Customers",
+      "meta_description": "Zoho CRM is an online Sales CRM software to help manage your customer operations in one CRM platform. Trusted by over 100+ million users worldwide!",
+      "headings": {
+        "h1": [
+          "Your great Indian growth story"
+        ],
+        "h2": [
+          "Get started with your 15-day free trial",
+          "Trusted by 300K+ businesses worldwide",
+          "Teams that work together, win together",
+          "Staying relevant and driving innovation, since 2005",
+          "Supercharge your sales with Zia Agents",
+          "AI is here to assist.",
+          "Everything your business needs, with a neat 360\u00b0 view.",
+          "Grow with Zoho",
+          "Take us for a spin!",
+          "Frequently Asked Questions"
+        ],
+        "h3": [
+          "Can I integrate my favorite apps with Zoho CRM?"
+        ]
+      },
+      "features": [
+        "GET STARTED Request Demo Why Zoho CRM? Integrations Compare CRMs Edition Selector Quiz Compare Plans Awards & Titles Get Price Quote Contact Sales",
+        "Features"
+      ],
+      "pricing": [],
+      "ctas": [],
+      "social_links": {
+        "twitter": "https://twitter.com/zohocrm",
+        "linkedin": "https://linkedin.com/showcase/zohocrm/",
+        "facebook": "https://www.facebook.com/crmzoho",
+        "instagram": "https://www.instagram.com/zoho_crm/",
+        "youtube": "https://youtube.com/c/ZohoCRMofficial"
+      },
+      "integrations": [],
+      "trust_signals": {
+        "testimonials": [],
+        "certifications": [],
+        "companies": [],
+        "stats": []
+      }
+    }
+  },
+  "summary": {
+    "company_name": "Zoho CRM",
+    "description": "Zoho CRM is an online Sales CRM software to help manage your customer operations in one CRM platform. Trusted by over 100+ million users worldwide!",
+    "domain": "www.zoho.com",
+    "website_url": "https://www.zoho.com/en-in/crm/",
+    "pricing_tiers": 2,
+    "features_count": 9,
+    "total_pages_scraped": 9,
+    "ctas": [
+      "Sign Up"
+    ],
+    "socials": {
+      "twitter": "https://twitter.com/zohocrm",
+      "linkedin": "https://linkedin.com/showcase/zohocrm/",
+      "facebook": "https://www.facebook.com/crmzoho",
+      "instagram": "https://www.instagram.com/zoho_crm/",
+      "youtube": "https://youtube.com/c/ZohoCRMofficial"
+    },
+    "integrations": [
+      "Integrations Zoho Campaigns seamlessly integrates with your tech stack and lets your data work harder for you thanks to a variety of in-house and external application integrations. MORE INTEGRATIONS Youtube Salesforce SurveyMonkey Hubspot Zoho CRM Zapier Zoho Books Shopify Zoho Meeting ZenDesk Zoho Survey Litmus",
+      "Partners",
+      "Youtube Salesforce SurveyMonkey Hubspot Zoho CRM Zapier Zoho Books Shopify Zoho Meeting ZenDesk Zoho Survey Litmus"
+    ],
+    "trust_signals": {
+      "testimonials": [
+        "\"You can be a startup, mid-sized company, or an enterprise\u2014Zoho One is a boon for all.\"",
+        "Prakarsh Gagdani CEO, 5paisa.com (an IIFL subsidiary)",
+        "\"With our complete business under control, our productivity is up by 80% in the last year that we have been using Zoho.\" Thomas John Managing Director, Agappe Diagnostics",
+        "A little over a year ago, the entire NIC\u2019s (National Informatics Centre) email system, which was previously run on other applications, shifted to a Zoho email basis after a process of price discovery and tendering. It is functioning effectively, and we\u2019ve been quite happy with the way it\u2019s been working. S Krishnan Secretary of the Ministry of Electronics and IT, Government of India",
+        "Previous We really like Zoho Campaigns for its features and the value for the money we are paying. In terms of open rates, I think we're sitting at around 50%, which is really phenomenal. Tal Moore Sharp Educational Specialist, SMD Technologies Next",
+        "Salesforce is a nightmare to setup. Zoho is 100x easier to setup and use. Mark Kosier Founder, Cyber Merced",
+        "We upgraded at the beginning of quarantine to CRM Plus. Comes w/ the crm, #socialmedia mgmt, campaigns, surveys, project assignments, work flow charts, surveys, etc. Each part integrates with the others so I get the bigger picture of who's engaging w/ what. Tom & Angela Balsamo Coffee News"
+      ],
+      "certifications": [
+        "Zoho for Enterprise"
+      ],
+      "companies": [],
+      "stats": [
+        "Strata cut down ticket resolution time by 50% using Zoho Desk.",
+        "50% faster implementation than most customer service software",
+        "million users across",
+        "Over 100 million users trust Zoho globally."
+      ]
+    }
+  }
+}
